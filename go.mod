@@ -7,4 +7,4 @@ require (
 	go.uber.org/goleak v1.3.0
 )
 
-require github.com/bits-and-blooms/bitset v1.24.4 // indirect
+require github.com/bits-and-blooms/bitset v1.30.0 // indirect
