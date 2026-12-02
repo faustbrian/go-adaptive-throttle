@@ -4,6 +4,11 @@ All notable changes to this module are documented here.
 
 ## Unreleased
 
+### Changed
+
+- List every `reflect.Kind` in the nil-dependency check for the Golib lint
+  floor. Validation results are unchanged.
+
 ### Documentation
 
 - Clarify source contracts for defaults, trusted collaborators, cancellation,
