@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "nil-flow",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "d0a4363b7416d595275461b2ea1dc03d3cc65b3288486a5e6617f383757e4f7a",
+      "count": 1
+    }
+  ]
+}
