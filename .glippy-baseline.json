@@ -7,6 +7,13 @@
       "message_key": "nil-dereference",
       "source_fingerprint": "d0a4363b7416d595275461b2ea1dc03d3cc65b3288486a5e6617f383757e4f7a",
       "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "policy.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "b6774caee2bc358b12d8504be51f0e0d58dfcbc277d5375a0328dc5260343ac0",
+      "count": 1
     }
   ]
 }
