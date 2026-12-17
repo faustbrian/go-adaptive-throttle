@@ -45,10 +45,7 @@ def anchors(document: Path) -> set[str]:
     return result
 
 
-documents = [
-    path for path in Path(".").rglob("*.md")
-    if ".golib-tooling" not in path.parts and ".verification" not in path.parts
-]
+documents = list(Path(".").rglob("*.md"))
 anchor_cache = {document.resolve(): anchors(document) for document in documents}
 for document in documents:
     prose: list[str] = []
