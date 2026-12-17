@@ -108,23 +108,15 @@ classifiers, priority resolvers, and observers must support concurrent calls.
 - [Compatibility policy](COMPATIBILITY.md)
 - [Release history](CHANGELOG.md)
 
-Shared construction, ownership, lifecycle, and composition expectations follow
-the versioned [Golib ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md)
-and its [Resilience family](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection).
-
 ## Verification
 
 ```sh
 go test ./...
-make ci
+scripts/check.sh
 ```
 
-`make check` and `make ci` use bounded local checks with the public verifier
-declared in `.golib.yaml`, including named race assertions for concurrent state
-operations and cancellation callback isolation. `make check-full` retains online
-specification validation and full assurance; select it for the relevant material
-risk or release boundary. See [contributor verification](CONTRIBUTING.md#verification)
-for focused fuzzing, optional local mutation and release qualification.
+`scripts/check.sh` runs the same checks as CI. See
+[contributor verification](CONTRIBUTING.md#verification) for focused fuzzing.
 
 ## References
 
